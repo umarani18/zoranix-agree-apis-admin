@@ -1,0 +1,8 @@
+const RPC_URL="https://sepolia.infura.io/v3/158ada5551234192bd252d5ced2a911d"
+const NOTARY_CONTRACT_ADDRESS="0x9F54488d507D8B436f34fFe7D1F158755196dfb8"
+
+
+module.exports = {
+  RPC_URL,
+  NOTARY_CONTRACT_ADDRESS
+}

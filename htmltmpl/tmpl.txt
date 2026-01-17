@@ -1,0 +1,34 @@
+var html = "<!doctype html><html lang='en'><head><meta charset='utf-8'>";
+        html += "<title>JobCart Inc</title>";
+        html += "<style>"
+        html += ".clsLogo{ width:60% !important; height:30% !important; }"
+        html += ".clsEmailBox{ text-align:center !important; }"
+        html += ".clsCntBox{ background-color:#fff;padding:20px;border:1px solid #bebebe;border-top:6px solid #AB2020 !important; }"
+        html += ".clsDIVBox{ padding:30px !important; }"
+
+        html += "@media screen and (max-width: 700px){"
+        html += ".clsLogo{ width:100% !important; height:30% !important; }"
+        html += ".clsEmailBox{ text-align:center !important; }"
+        html += ".clsCntBox{ background-color:#fff;padding:20px;border:1px solid #bebebe;border-top:6px solid #AB2020 !important; }"
+        html += ".clsDIVBox{ padding:0px !important; }"
+        html += "}"
+        html += "</style>"
+        html += "</head><body>"
+
+        html += "<div style='background-color:#F8F9FA;padding:10px'>"
+
+        html += "<table border='0' width='100%'>"
+        html += "<tr><td><div class='clsDIVBox'>"
+        html += "<table border='0' width='100%' class='clsCntBox'>${data.message}</table>"
+        html += "</div></td></tr>"
+
+        html += "<tr><td>"
+        html += "<div style='margin-top:40px;' class='clsEmailBox'><img src='${data.logoUrl}' style='max-width:550px !important;max-height:400px !important;' class='clsLogo' /></div>"
+        //html += "<div style='margin-top:40px;margin-bottom:2px'>22 Fredrick St, Suite 700, Kitchener ON N2H 6M6</div>"
+        html += "</td></tr>"
+        html += "</table>"
+
+        html += "</div>"
+        html += "</body></html>"
+
+<!--<div style='margin-top:40px;margin-bottom:2px'>22 Fredrick St, Suite 700, Kitchener ON N2H 6M6</div>-->

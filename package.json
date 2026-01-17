@@ -1,0 +1,36 @@
+{
+  "name": "agree-apis-admin",
+  "version": "1.0.0",
+  "description": "agree-upon admin apis",
+  "main": "server.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "nodemon server.js",
+    "dev": "nodemon server.js",
+    "install-libreoffice": "sudo apt update && sudo apt install libreoffice -y"
+  },
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@sendgrid/mail": "^8.1.4",
+    "axios": "^1.8.2",
+    "bcrypt": "^5.1.1",
+    "bcryptjs": "^3.0.2",
+    "body-parser": "^1.20.3",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2",
+    "jsonwebtoken": "^9.0.2",
+    "libreoffice-convert": "^1.6.1",
+    "multer": "^1.4.5-lts.2",
+    "mysql2": "^3.12.0",
+    "openai": "^4.86.1",
+    "pdf-lib": "^1.17.1",
+    "puppeteer": "^24.7.2",
+    "sequelize": "^6.37.6",
+    "web3": "^4.16.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.9"
+  }
+}
